@@ -608,6 +608,125 @@
     .stats-inner { grid-template-columns: repeat(2, 1fr); }
     .nav-links { display: none; }
   }
+/* ── PERFECT MOBILE CONTACT ── */
+
+@media (max-width: 600px) {
+
+  #contact {
+    padding: 4rem 5vw;
+  }
+
+  #contact .section-title {
+    font-size: 2.4rem;
+    line-height: 1.05;
+    margin-bottom: 2rem;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  /* Terminal */
+  .git-terminal {
+    width: 100%;
+    border-radius: 10px;
+  }
+
+  .terminal-header {
+    padding: 11px 13px;
+  }
+
+  .terminal-dot {
+    width: 8px;
+    height: 8px;
+  }
+
+  .terminal-title {
+    font-size: 0.65rem;
+    margin-left: 5px;
+    white-space: nowrap;
+  }
+
+  .terminal-body {
+    padding: 18px 12px;
+  }
+
+  .terminal-command {
+    font-size: 0.78rem;
+    margin-bottom: 16px;
+  }
+
+  /* Contact items */
+  .git-contact-list {
+    gap: 9px;
+  }
+
+  .git-contact-item {
+    display: block;
+    padding: 12px;
+    border-radius: 7px;
+  }
+
+  .git-label {
+    display: inline-block;
+    min-width: 62px;
+    font-size: 0.7rem;
+  }
+
+  .git-arrow {
+    margin-right: 5px;
+    font-size: 0.7rem;
+  }
+
+  .git-value {
+    font-size: 0.72rem;
+    color: #e2e8f0;
+
+    /* Allow long email/URLs to wrap */
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    white-space: normal;
+    line-height: 1.5;
+  }
+
+  .git-contact-item:hover {
+    transform: translateX(2px);
+  }
+
+  /* Status */
+  .terminal-status {
+    margin-top: 18px;
+    padding-top: 15px;
+    font-size: 0.7rem;
+    line-height: 1.5;
+  }
+
+  /* Resume card */
+  .resume-cta-box {
+    padding: 1.5rem;
+    border-radius: 10px;
+  }
+
+  .resume-cta-box h3 {
+    font-size: 1.15rem;
+  }
+
+  .resume-cta-box p {
+    font-size: 0.82rem;
+    line-height: 1.6;
+    margin-bottom: 1.2rem;
+  }
+
+  .resume-cta-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 13px 18px;
+    font-size: 0.82rem;
+  }
+}
+
+
 </style>
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-YL75B8QJ3R"></script>
